@@ -1,0 +1,5 @@
+/Users/emanuelsandovaljimenez/Proyectos/reto-productos-java/productos-api/src/test/java/com/reto/productos/application/usecase/ProductoUseCaseTest.java
+/Users/emanuelsandovaljimenez/Proyectos/reto-productos-java/productos-api/src/test/java/com/reto/productos/infrastructure/persistence/adapter/ProductoPersistenceAdapterIntegrationTest.java
+/Users/emanuelsandovaljimenez/Proyectos/reto-productos-java/productos-api/src/test/java/com/reto/productos/infrastructure/persistence/mapper/ProductoPersistenceMapperTest.java
+/Users/emanuelsandovaljimenez/Proyectos/reto-productos-java/productos-api/src/test/java/com/reto/productos/infrastructure/web/controller/ProductoControllerIntegrationTest.java
+/Users/emanuelsandovaljimenez/Proyectos/reto-productos-java/productos-api/src/test/java/com/reto/productos/infrastructure/web/mapper/ProductoWebMapperTest.java

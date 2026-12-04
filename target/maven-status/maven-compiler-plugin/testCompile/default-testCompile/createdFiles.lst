@@ -1,0 +1,5 @@
+com/reto/productos/infrastructure/web/controller/ProductoControllerIntegrationTest.class
+com/reto/productos/infrastructure/persistence/adapter/ProductoPersistenceAdapterIntegrationTest.class
+com/reto/productos/application/usecase/ProductoUseCaseTest.class
+com/reto/productos/infrastructure/web/mapper/ProductoWebMapperTest.class
+com/reto/productos/infrastructure/persistence/mapper/ProductoPersistenceMapperTest.class
